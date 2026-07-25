@@ -1,0 +1,187 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Manrope', sans-serif;
+    background-color: #fdf9ee; /* Soft Ivory */
+    color: #1c1c15; /* Deep Charcoal */
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #fdf9ee;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #d0c5af;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #7f7663;
+  }
+}
+
+/* Custom Scroll reveal classes */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 1.2s cubic-bezier(0.16, 1, 0.3, 1), transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-left {
+  opacity: 0;
+  transform: translateX(-50px);
+  transition: opacity 1.2s cubic-bezier(0.16, 1, 0.3, 1), transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-left.active {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.reveal-right {
+  opacity: 0;
+  transform: translateX(50px);
+  transition: opacity 1.2s cubic-bezier(0.16, 1, 0.3, 1), transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-right.active {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Glassmorphism Classes */
+.glass-nav {
+  background: rgba(253, 249, 238, 0.75);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+.glass-card {
+  background: rgba(253, 249, 238, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(208, 197, 175, 0.25);
+}
+
+/* Slideshow Crossfade and Ken Burns */
+@keyframes kenburns {
+  0% { transform: scale(1) translate(0, 0); }
+  50% { transform: scale(1.08) translate(1%, -0.5%); }
+  100% { transform: scale(1) translate(0, 0); }
+}
+
+@keyframes crossfade {
+  0%, 16% { opacity: 1; }
+  20%, 96% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+.slideshow-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  animation: crossfade 24s infinite ease-in-out;
+}
+
+.slideshow-img:nth-child(1) { animation-delay: 0s; opacity: 1; }
+.slideshow-img:nth-child(2) { animation-delay: 4s; }
+.slideshow-img:nth-child(3) { animation-delay: 8s; }
+.slideshow-img:nth-child(4) { animation-delay: 12s; }
+.slideshow-img:nth-child(5) { animation-delay: 16s; }
+.slideshow-img:nth-child(6) { animation-delay: 20s; }
+
+.ken-burns {
+  animation-name: crossfade, kenburns;
+  animation-duration: 24s, 48s;
+  animation-timing-function: ease-in-out, ease-in-out;
+}
+
+/* Button & Card Hover Effects */
+.btn-primary-hover {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.btn-primary-hover:hover {
+  background-color: #d4af37; /* Champagne Gold */
+  color: #1c1c15;
+  letter-spacing: 0.15em;
+}
+
+/* Underline focus styles for Boutique Inputs */
+.boutique-input {
+  background: transparent;
+  border-bottom: 1px solid rgba(127, 118, 99, 0.4);
+  transition: border-color 0.3s ease;
+}
+.boutique-input:focus {
+  outline: none;
+  border-color: #d4af37;
+}
+
+/* Hide scrollbar for cart drawer */
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Custom animation for bag drawer slide in */
+@keyframes slideIn {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+.animate-slide-in {
+  animation: slideIn 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Button Shine Effect */
+@keyframes shine {
+  100% { left: 125%; }
+}
+.btn-shine-effect {
+  position: relative;
+  overflow: hidden;
+}
+.btn-shine-effect::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -50%;
+  width: 30%;
+  height: 100%;
+  background: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.3) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transform: skewX(-25deg);
+  transition: 0.75s;
+}
+.btn-shine-effect:hover::after {
+  animation: shine 1.2s ease-in-out;
+}

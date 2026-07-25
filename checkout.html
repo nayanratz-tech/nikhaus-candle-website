@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Checkout | Nikhaus Candle Co.</title>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="bg-background font-body text-on-surface antialiased">
+  
+  <header class="h-20 w-full px-margin-mobile lg:px-margin-desktop flex items-center justify-between border-b border-outline-variant/30 bg-surface">
+    <a class="flex items-center gap-3" href="/index.html">
+      <img alt="Nikhaus" class="w-14 h-14 rounded-full object-cover" src="/images/WhatsApp Image 2026-07-24 at 9.47.53 AM.jpeg">
+      <span class="font-headline text-on-surface tracking-widest uppercase text-lg font-bold">Nikhaus</span>
+    </a>
+    <a href="/shop.html" class="text-xs font-label uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors flex items-center gap-1">
+      <span class="material-symbols-outlined text-sm">arrow_back</span> Return to Shop
+    </a>
+  </header>
+
+  <main class="w-full min-h-[calc(100vh-80px)]">
+    <div class="flex flex-col lg:flex-row max-w-[1440px] mx-auto">
+      
+      <!-- Left Column: Forms -->
+      <div class="flex-grow px-margin-mobile py-10 lg:px-16 lg:py-16">
+        <div class="max-w-[640px] mx-auto w-full">
+          
+          <!-- Breadcrumb Progress -->
+          <nav class="flex items-center space-x-2 text-[10px] font-label text-on-surface-variant mb-10 uppercase tracking-widest">
+            <a href="/shop.html" class="hover:text-primary transition-colors">Bag</a>
+            <span class="material-symbols-outlined text-xs">chevron_right</span>
+            <span id="breadcrumb-info" class="text-primary font-bold">Information</span>
+            <span class="material-symbols-outlined text-xs">chevron_right</span>
+            <span id="breadcrumb-shipping" class="opacity-50">Shipping</span>
+            <span class="material-symbols-outlined text-xs">chevron_right</span>
+            <span id="breadcrumb-payment" class="opacity-50">Payment</span>
+          </nav>
+
+          <h1 class="text-3xl md:text-5xl font-headline text-on-surface mb-8 tracking-tight font-bold">Checkout</h1>
+
+          <!-- STEP 1: INFORMATION FORM -->
+          <div id="step-info" class="space-y-8">
+            <section>
+              <div class="flex justify-between items-baseline mb-4">
+                <h2 class="text-xl font-headline text-on-surface font-bold">Contact</h2>
+                <a class="text-xs font-label text-primary underline hover:text-on-surface transition-colors" href="#">Log in</a>
+              </div>
+              <div class="relative group">
+                <input class="w-full bg-transparent border-b border-outline-variant py-4 px-2 text-sm text-on-surface focus:outline-none focus:border-primary transition-colors peer boutique-input" id="email" placeholder=" " type="email" required />
+                <label class="absolute left-2 top-4 text-xs text-on-surface-variant transition-all peer-focus:-top-2 peer-focus:text-[10px] peer-focus:text-primary peer-[:not(:placeholder-shown)]:-top-2 peer-[:not(:placeholder-shown)]:text-[10px] cursor-text" for="email">Email or mobile number</label>
+              </div>
+              <div class="mt-4 flex items-center">
+                <input class="w-4 h-4 rounded border-outline-variant text-primary focus:ring-primary bg-transparent cursor-pointer" id="newsletter" type="checkbox" />
+                <label class="ml-3 text-xs text-on-surface-variant cursor-pointer" for="newsletter">Email me with news, bulk offers, and studio updates</label>
+              </div>
+            </section>
+
+            <section>
+              <h2 class="text-xl font-headline text-on-surface mb-4 font-bold">Shipping Address</h2>
+              <div class="space-y-6">
+                <div class="relative group">
+                  <select class="w-full bg-transparent border-b border-outline-variant py-4 px-2 text-sm text-on-surface focus:outline-none focus:border-primary transition-colors appearance-none peer cursor-pointer" id="country">
+                    <option value="IN">India</option>
+                    <option value="US">United States</option>
+                    <option value="UK">United Kingdom</option>
+                    <option value="CA">Canada</option>
+                  </select>
+                  <label class="absolute left-2 -top-2 text-[10px] text-on-surface-variant" for="country">Country/Region</label>
+                  <span class="material-symbols-outlined absolute right-2 top-4 pointer-events-none text-on-surface-variant text-lg">expand_more</span>
+                </div>
+                
+                <div class="flex gap-4">
+                  <div class="relative group flex-1">
+                    <input class="w-full bg-transparent border-b border-outline-variant py-4 px-2 text-sm text-on-surface focus:outline-none focus:border-primary transition-colors peer boutique-input" id="firstName" placeholder=" " type="text" required />
+                    <label class="absolute left-2 top-4 text-xs text-on-surface-variant transition-all peer-focus:-top-2 peer-focus:text-[10px] peer-focus:text-primary peer-[:not(:placeholder-shown)]:-top-2 peer-[:not(:placeholder-shown)]:text-[10px] cursor-text" for="firstName">First name</label>
+                  </div>
+                  <div class="relative group flex-1">
+                    <input class="w-full bg-transparent border-b border-outline-variant py-4 px-2 text-sm text-on-surface focus:outline-none focus:border-primary transition-colors peer boutique-input" id="lastName" placeholder=" " type="text" required />
+                    <label class="absolute left-2 top-4 text-xs text-on-surface-variant transition-all peer-focus:-top-2 peer-focus:text-[10px] peer-focus:text-primary peer-[:not(:placeholder-shown)]:-top-2 peer-[:not(:placeholder-shown)]:text-[10px] cursor-text" for="lastName">Last name</label>
+                  </div>
+                </div>
+
+                <div class="relative group">
+                  <input class="w-full bg-transparent border-b border-outline-variant py-4 px-2 text-sm text-on-surface focus:outline-none focus:border-primary transition-colors peer boutique-input" id="address" placeholder=" " type="text" required />
+                  <label class="absolute left-2 top-4 text-xs text-on-surface-variant transition-all peer-focus:-top-2 peer-focus:text-[10px] peer-focus:text-primary peer-[:not(:placeholder-shown)]:-top-2 peer-[:not(:placeholder-shown)]:text-[10px] cursor-text" for="address">Address line 1</label>
+                </div>
+
+                <div class="relative group">
+                  <input class="w-full bg-transparent border-b border-outline-variant py-4 px-2 text-sm text-on-surface focus:outline-none focus:border-primary transition-colors peer boutique-input" id="apartment" placeholder=" " type="text" />
+                  <label class="absolute left-2 top-4 text-xs text-on-surface-variant transition-all peer-focus:-top-2 peer-focus:text-[10px] peer-focus:text-primary peer-[:not(:placeholder-shown)]:-top-2 peer-[:not(:placeholder-shown)]:text-[10px] cursor-text" for="apartment">Apartment, suite, unit (optional)</label>
+                </div>
+
+                <div class="flex gap-4">
+                  <div class="relative group flex-[2]">
+                    <input class="w-full bg-transparent border-b border-outline-variant py-4 px-2 text-sm text-on-surface focus:outline-none focus:border-primary transition-colors peer boutique-input" id="city" placeholder=" " type="text" required />
+                    <label class="absolute left-2 top-4 text-xs text-on-surface-variant transition-all peer-focus:-top-2 peer-focus:text-[10px] peer-focus:text-primary peer-[:not(:placeholder-shown)]:-top-2 peer-[:not(:placeholder-shown)]:text-[10px] cursor-text" for="city">City</label>
+                  </div>
+                  <div class="relative group flex-1">
+                    <input class="w-full bg-transparent border-b border-outline-variant py-4 px-2 text-sm text-on-surface focus:outline-none focus:border-primary transition-colors peer boutique-input" id="state" placeholder=" " type="text" required />
+                    <label class="absolute left-2 top-4 text-xs text-on-surface-variant transition-all peer-focus:-top-2 peer-focus:text-[10px] peer-focus:text-primary peer-[:not(:placeholder-shown)]:-top-2 peer-[:not(:placeholder-shown)]:text-[10px] cursor-text" for="state">State</label>
+                  </div>
+                  <div class="relative group flex-1">
+                    <input class="w-full bg-transparent border-b border-outline-variant py-4 px-2 text-sm text-on-surface focus:outline-none focus:border-primary transition-colors peer boutique-input" id="zip" placeholder=" " type="text" required />
+                    <label class="absolute left-2 top-4 text-xs text-on-surface-variant transition-all peer-focus:-top-2 peer-focus:text-[10px] peer-focus:text-primary peer-[:not(:placeholder-shown)]:-top-2 peer-[:not(:placeholder-shown)]:text-[10px] cursor-text" for="zip">PIN code</label>
+                  </div>
+                </div>
+
+                <div class="relative group">
+                  <input class="w-full bg-transparent border-b border-outline-variant py-4 px-2 text-sm text-on-surface focus:outline-none focus:border-primary transition-colors peer boutique-input" id="phone" placeholder=" " type="tel" required />
+                  <label class="absolute left-2 top-4 text-xs text-on-surface-variant transition-all peer-focus:-top-2 peer-focus:text-[10px] peer-focus:text-primary peer-[:not(:placeholder-shown)]:-top-2 peer-[:not(:placeholder-shown)]:text-[10px] cursor-text" for="phone">Phone number</label>
+                </div>
+              </div>
+            </section>
+
+            <div class="flex flex-col sm:flex-row justify-between items-center gap-4 border-t border-outline-variant/20 pt-6">
+              <a class="text-xs font-label text-primary hover:text-on-surface transition-colors flex items-center return-to-bag" href="/shop.html">
+                <span class="material-symbols-outlined mr-1.5 text-lg">arrow_back</span> Return to bag
+              </a>
+              <button id="btn-to-shipping" class="w-full sm:w-auto bg-[#2b2b2b] text-white px-8 py-4 rounded font-label text-xs uppercase tracking-widest hover:bg-[#d4af37] hover:text-[#1c1c15] transition-all duration-300 shadow-md">
+                Continue to shipping
+              </button>
+            </div>
+          </div>
+
+          <!-- STEP 2: SHIPPING METHODS FORM -->
+          <div id="step-shipping" class="hidden space-y-8 animate-fade-in">
+            <div class="border border-outline-variant/30 rounded p-6 space-y-4">
+              <div class="flex justify-between items-start gap-4 text-xs">
+                <span class="text-on-surface-variant uppercase tracking-wider font-semibold w-16">Contact</span>
+                <span id="summary-email" class="flex-grow text-on-surface font-light">email@address.com</span>
+                <a href="#" class="text-primary underline return-to-bag">Change</a>
+              </div>
+              <div class="h-px bg-outline-variant/20"></div>
+              <div class="flex justify-between items-start gap-4 text-xs">
+                <span class="text-on-surface-variant uppercase tracking-wider font-semibold w-16">Ship to</span>
+                <span id="summary-address" class="flex-grow text-on-surface font-light">Address line, City, Zip</span>
+                <a href="#" class="text-primary underline return-to-bag">Change</a>
+              </div>
+            </div>
+
+            <section>
+              <h2 class="text-xl font-headline text-on-surface mb-6 font-bold">Shipping Method</h2>
+              <div class="border border-outline-variant/30 rounded overflow-hidden">
+                <!-- Standard Shipping -->
+                <label class="flex items-center justify-between p-6 cursor-pointer hover:bg-surface-container-low/40 transition-colors">
+                  <div class="flex items-center gap-4">
+                    <input class="w-4 h-4 text-primary bg-transparent border-outline" id="shipping-standard" name="shipping-method" type="radio" checked />
+                    <div>
+                      <p class="text-sm font-semibold text-on-surface">Standard Delivery</p>
+                      <p class="text-[11px] text-on-surface-variant font-light mt-0.5">Delivery in 4 - 7 business days</p>
+                    </div>
+                  </div>
+                  <span class="text-xs font-semibold text-primary uppercase">Free</span>
+                </label>
+                <div class="h-px bg-outline-variant/20"></div>
+                <!-- Express Shipping -->
+                <label class="flex items-center justify-between p-6 cursor-pointer hover:bg-surface-container-low/40 transition-colors">
+                  <div class="flex items-center gap-4">
+                    <input class="w-4 h-4 text-primary bg-transparent border-outline" id="shipping-express" name="shipping-method" type="radio" />
+                    <div>
+                      <p class="text-sm font-semibold text-on-surface">Express Courier</p>
+                      <p class="text-[11px] text-on-surface-variant font-light mt-0.5">Priority dispatch, Delivery in 2 - 3 business days</p>
+                    </div>
+                  </div>
+                  <span class="text-xs font-semibold text-on-surface">₹150</span>
+                </label>
+              </div>
+            </section>
+
+            <div class="flex flex-col sm:flex-row justify-between items-center gap-4 border-t border-outline-variant/20 pt-6">
+              <a class="text-xs font-label text-primary hover:text-on-surface transition-colors flex items-center return-to-bag" href="#">
+                <span class="material-symbols-outlined mr-1.5 text-lg">arrow_back</span> Return to information
+              </a>
+              <button id="btn-to-payment" class="w-full sm:w-auto bg-[#2b2b2b] text-white px-8 py-4 rounded font-label text-xs uppercase tracking-widest hover:bg-[#d4af37] hover:text-[#1c1c15] transition-all duration-300 shadow-md">
+                Continue to payment
+              </button>
+            </div>
+          </div>
+
+          <!-- STEP 3: PAYMENT FORM -->
+          <div id="step-payment" class="hidden space-y-8 animate-fade-in">
+            <div class="border border-outline-variant/30 rounded p-6 space-y-4">
+              <div class="flex justify-between items-start gap-4 text-xs">
+                <span class="text-on-surface-variant uppercase tracking-wider font-semibold w-16">Ship to</span>
+                <span id="summary-address-payment" class="flex-grow text-on-surface font-light">Address line, City, Zip</span>
+              </div>
+              <div class="h-px bg-outline-variant/20"></div>
+              <div class="flex justify-between items-start gap-4 text-xs">
+                <span class="text-on-surface-variant uppercase tracking-wider font-semibold w-16">Shipping</span>
+                <span id="summary-shipping-method" class="flex-grow text-on-surface font-light">Standard Delivery (Free)</span>
+              </div>
+            </div>
+
+            <section class="space-y-6">
+              <div class="flex flex-col gap-1">
+                <h2 class="text-xl font-headline text-on-surface font-bold">Payment Details</h2>
+                <p class="text-xs text-on-surface-variant font-light">All credit card transactions are secure and encrypted.</p>
+              </div>
+              
+              <div class="border border-outline-variant/30 rounded p-6 space-y-6 bg-surface-container-low/20">
+                <div class="relative group">
+                  <input class="w-full bg-transparent border-b border-outline-variant py-4 px-2 text-sm text-on-surface focus:outline-none focus:border-primary transition-colors peer boutique-input" id="card-number" placeholder=" " type="text" required />
+                  <label class="absolute left-2 top-4 text-xs text-on-surface-variant transition-all peer-focus:-top-2 peer-focus:text-[10px] peer-focus:text-primary peer-[:not(:placeholder-shown)]:-top-2 peer-[:not(:placeholder-shown)]:text-[10px] cursor-text" for="card-number">Card number</label>
+                  <span class="material-symbols-outlined absolute right-2 top-4 text-on-surface-variant">credit_card</span>
+                </div>
+                
+                <div class="flex gap-4">
+                  <div class="relative group flex-1">
+                    <input class="w-full bg-transparent border-b border-outline-variant py-4 px-2 text-sm text-on-surface focus:outline-none focus:border-primary transition-colors peer boutique-input" id="card-expiry" placeholder=" " type="text" required />
+                    <label class="absolute left-2 top-4 text-xs text-on-surface-variant transition-all peer-focus:-top-2 peer-focus:text-[10px] peer-focus:text-primary peer-[:not(:placeholder-shown)]:-top-2 peer-[:not(:placeholder-shown)]:text-[10px] cursor-text" for="card-expiry">Expiration date (MM/YY)</label>
+                  </div>
+                  <div class="relative group flex-1">
+                    <input class="w-full bg-transparent border-b border-outline-variant py-4 px-2 text-sm text-on-surface focus:outline-none focus:border-primary transition-colors peer boutique-input" id="card-cvv" placeholder=" " type="password" maxlength="3" required />
+                    <label class="absolute left-2 top-4 text-xs text-on-surface-variant transition-all peer-focus:-top-2 peer-focus:text-[10px] peer-focus:text-primary peer-[:not(:placeholder-shown)]:-top-2 peer-[:not(:placeholder-shown)]:text-[10px] cursor-text" for="card-cvv">CVV</label>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <div class="flex flex-col sm:flex-row justify-between items-center gap-4 border-t border-outline-variant/20 pt-6">
+              <a class="text-xs font-label text-primary hover:text-on-surface transition-colors flex items-center return-to-bag" href="#">
+                <span class="material-symbols-outlined mr-1.5 text-lg">arrow_back</span> Return to shipping
+              </a>
+              <button id="btn-place-order" class="w-full sm:w-auto bg-on-surface text-on-primary px-8 py-4 rounded font-label text-xs uppercase tracking-widest hover:bg-primary-container hover:text-on-primary-container transition-all duration-300 shadow-md">
+                Complete Order
+              </button>
+            </div>
+          </div>
+
+          <!-- STEP 4: SUCCESS VIEW -->
+          <div id="step-success" class="hidden text-center py-16 space-y-8 animate-fade-in">
+            <div class="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center mx-auto text-primary">
+              <span class="material-symbols-outlined text-4xl">done</span>
+            </div>
+            <div class="space-y-3">
+              <h2 class="text-3xl md:text-5xl font-headline text-on-surface font-bold">Thank You for Your Order</h2>
+              <p class="text-sm text-on-surface-variant font-light max-w-md mx-auto">
+                Your order is confirmed. Our atelier artisans have received your request and will begin pouring, finishing, and packing your candles with care.
+              </p>
+            </div>
+            
+            <div class="bg-surface-container-low/40 border border-outline-variant/20 rounded-md p-6 max-w-sm mx-auto space-y-4">
+              <div class="text-xs text-on-surface-variant">
+                Order Reference: <span id="success-order-id" class="font-bold text-on-surface">NK-987456</span>
+              </div>
+              <p class="text-[11px] text-on-surface-variant leading-relaxed">
+                A confirmation email with PAN-India tracking details will be dispatched as soon as the package is ready for courier collection.
+              </p>
+            </div>
+
+            <div class="pt-6">
+              <a href="/shop.html" class="inline-flex items-center justify-center px-10 py-4 bg-on-surface text-on-primary hover:bg-primary-container hover:text-on-surface text-xs font-label uppercase tracking-widest rounded-sm transition-all shadow-md">
+                Continue Shopping
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Right Column: Order Summary Sidebar -->
+      <div id="checkout-summary-panel" class="w-full lg:w-[480px] bg-surface-container-low/30 px-margin-mobile py-10 lg:px-12 lg:py-16 border-t lg:border-t-0 lg:border-l border-outline-variant/30">
+        <div class="max-w-[480px] mx-auto w-full space-y-8">
+          
+          <!-- Collapsible summary for mobile -->
+          <div class="space-y-6">
+            <h2 class="text-lg font-headline text-on-surface font-semibold border-b border-outline-variant/10 pb-3 uppercase tracking-wider">Order Summary</h2>
+            <div id="checkout-items-list" class="max-h-[300px] overflow-y-auto pr-2 hide-scrollbar">
+              <!-- Rendered dynamically by checkout.js -->
+            </div>
+          </div>
+
+          <div class="h-px bg-outline-variant/20"></div>
+
+          <!-- Discount code input -->
+          <div class="flex gap-4">
+            <div class="relative group flex-grow">
+              <input class="w-full bg-transparent border-b border-outline-variant py-3 px-2 text-sm text-on-surface focus:outline-none focus:border-primary transition-colors peer boutique-input" id="discount" placeholder=" " type="text" />
+              <label class="absolute left-2 top-3 text-xs text-on-surface-variant transition-all peer-focus:-top-2 peer-focus:text-[10px] peer-focus:text-primary peer-[:not(:placeholder-shown)]:-top-2 peer-[:not(:placeholder-shown)]:text-[10px] cursor-text" for="discount">Gift card or discount code</label>
+            </div>
+            <button id="apply-discount-btn" class="px-6 py-2 border border-outline text-on-surface rounded text-xs font-label uppercase tracking-widest hover:border-primary hover:text-primary transition-colors bg-surface-container-high/20">
+              Apply
+            </button>
+          </div>
+
+          <div class="h-px bg-outline-variant/20"></div>
+
+          <!-- Calculation Rows -->
+          <div class="space-y-3.5 text-xs text-on-surface-variant">
+            <div class="flex justify-between items-center">
+              <span>Subtotal</span>
+              <span id="summary-subtotal" class="text-on-surface font-semibold">₹0</span>
+            </div>
+            <div id="summary-discount-row" class="flex justify-between items-center hidden text-[#735c00] font-semibold">
+              <span>Discount (10% Code)</span>
+              <span id="summary-discount">- ₹0</span>
+            </div>
+            <div id="summary-giftwrap-row" class="flex justify-between items-center hidden">
+              <span>Atelier Gift Box & Ribbon</span>
+              <span id="summary-giftwrap" class="text-on-surface font-semibold">₹0</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span>GST (18%)</span>
+              <span id="summary-gst" class="text-on-surface font-semibold">₹0</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span>Shipping</span>
+              <span id="summary-shipping" class="text-on-surface font-semibold">Calculated at next step</span>
+            </div>
+          </div>
+
+          <div class="h-px bg-outline-variant/20"></div>
+
+          <div class="flex justify-between items-end">
+            <span class="text-sm font-semibold text-on-surface">Total</span>
+            <div class="text-right">
+              <span class="text-[10px] text-on-surface-variant uppercase mr-1">INR</span>
+              <span id="summary-grandtotal" class="text-2xl font-headline text-on-surface font-bold">₹0</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <script type="module" src="/js/checkout.js"></script>
+</body>
+</html>

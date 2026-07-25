@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>The Collections | Nikhaus Candle Co.</title>
+  <meta name="description" content="Browse our luxury collections of artisanal scented candles, including sculptural pillars, traditional Urli pieces, coffee and dessert specialty styles.">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="bg-background font-body text-on-surface antialiased">
+
+  <!-- Header / Navigation -->
+  <header class="fixed top-0 w-full z-40 bg-surface/80 backdrop-blur-xl border-b border-outline-variant/30">
+    <div class="h-20 w-full px-margin-mobile lg:px-margin-desktop flex items-center justify-between">
+      <div class="flex items-center gap-12">
+        <a class="flex items-center gap-3" href="/index.html">
+          <img alt="Nikhaus" class="w-14 h-14 rounded-full object-cover" src="/images/WhatsApp Image 2026-07-24 at 9.47.53 AM.jpeg">
+          <span class="font-headline text-on-surface tracking-widest uppercase text-lg font-bold">Nikhaus</span>
+        </a>
+        <nav class="hidden lg:flex items-center gap-8">
+          <a class="text-xs font-label uppercase tracking-widest text-primary font-bold" href="/shop.html">Collections</a>
+          <a class="text-xs font-label uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors" href="/our-story.html">Our Story</a>
+        </nav>
+      </div>
+      
+      <div class="flex items-center gap-6">
+        <button class="open-search-btn text-on-surface-variant hover:text-on-surface transition-colors flex items-center">
+          <span class="material-symbols-outlined text-2xl font-light">search</span>
+        </button>
+        <button class="cart-toggle-btn text-on-surface-variant hover:text-on-surface transition-colors flex items-center gap-1">
+          <span class="material-symbols-outlined text-2xl font-light">shopping_bag</span>
+          <span class="text-xs font-semibold shopping-bag-count">(0)</span>
+        </button>
+        <button id="hamburger-btn" class="lg:hidden text-on-surface-variant hover:text-on-surface transition-colors flex items-center">
+          <span class="material-symbols-outlined text-2xl font-light">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div id="mobile-nav" class="hidden lg:hidden w-full bg-surface border-t border-outline-variant/20 px-margin-mobile py-6 flex flex-col gap-4">
+      <a class="text-sm font-label uppercase tracking-wider text-primary font-bold py-2" href="/shop.html">Shop Collections</a>
+      <a class="text-sm font-label uppercase tracking-wider text-on-surface-variant hover:text-primary py-2" href="/our-story.html">Our Story</a>
+    </div>
+  </header>
+
+  <main class="w-full pt-20">
+    <div class="flex flex-col w-full animate-fade-in">
+      
+      <!-- Header & Filters Banner -->
+      <section class="w-full px-margin-mobile md:px-margin-desktop py-12 md:py-20 bg-surface border-b border-outline-variant/20 relative">
+        <div class="max-w-container-max mx-auto flex flex-col lg:flex-row justify-between items-start lg:items-end gap-8 relative z-10">
+          <div class="flex flex-col gap-3 max-w-2xl">
+            <p class="text-xs font-label text-primary uppercase tracking-[0.2em] font-semibold">Curated Artistry</p>
+            <h1 id="shop-title" class="text-3xl md:text-5xl lg:text-6xl font-display text-on-surface leading-tight font-bold">The Collections</h1>
+            <p class="text-sm md:text-base text-on-surface-variant max-w-lg font-light leading-relaxed">
+              Explore our artisanal range of hand-poured candles. Enjoy exclusive wholesale tier discounts for bulk orders of 10+ items—perfect for weddings, corporate gifting, or events.
+            </p>
+          </div>
+          
+          <!-- Category list & sort selections -->
+          <div class="w-full lg:w-auto flex flex-col sm:flex-row gap-6 items-start sm:items-center">
+            <div class="flex items-center gap-3 overflow-x-auto w-full pb-2 sm:pb-0 scrollbar-none">
+              <button class="category-filter-btn text-xs font-label uppercase tracking-widest px-4 py-2 border-b-2 border-transparent transition-all whitespace-nowrap" data-category="All">All</button>
+              <button class="category-filter-btn text-xs font-label uppercase tracking-widest px-4 py-2 border-b-2 border-transparent transition-all whitespace-nowrap text-on-surface-variant" data-category="Sculptural">Sculptural</button>
+              <button class="category-filter-btn text-xs font-label uppercase tracking-widest px-4 py-2 border-b-2 border-transparent transition-all whitespace-nowrap text-on-surface-variant" data-category="Specialty">Specialty</button>
+              <button class="category-filter-btn text-xs font-label uppercase tracking-widest px-4 py-2 border-b-2 border-transparent transition-all whitespace-nowrap text-on-surface-variant" data-category="Traditional">Traditional</button>
+              <button class="category-filter-btn text-xs font-label uppercase tracking-widest px-4 py-2 border-b-2 border-transparent transition-all whitespace-nowrap text-on-surface-variant" data-category="Geometric">Geometric</button>
+            </div>
+            
+            <div class="flex items-center gap-4 flex-shrink-0">
+              <label for="sort-select" class="text-xs text-on-surface-variant uppercase tracking-wider font-semibold">Sort</label>
+              <select id="sort-select" class="text-xs font-label uppercase tracking-widest bg-transparent border-b border-outline py-1 focus:outline-none cursor-pointer">
+                <option value="default">Featured</option>
+                <option value="price-low">Price: Low to High</option>
+                <option value="price-high">Price: High to Low</option>
+                <option value="alpha">Alphabetical</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Products Grid Section -->
+      <section class="w-full px-margin-mobile md:px-margin-desktop py-16 md:py-24 bg-surface">
+        <div class="max-w-container-max mx-auto flex flex-col gap-6">
+          <div class="flex justify-between items-center text-xs text-on-surface-variant/70 border-b border-outline-variant/10 pb-4 mb-4">
+            <span id="results-count">0 products</span>
+            <span class="italic">Prices exclude shipping & taxes</span>
+          </div>
+          <div id="shop-products-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-gutter gap-y-12">
+            <!-- Rendered dynamically by shop.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Packaging Spotlight Section -->
+      <section class="w-full bg-surface-container-low py-24 overflow-hidden relative">
+        <div class="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-primary/5 to-transparent pointer-events-none"></div>
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+          <div class="flex flex-col gap-6 order-2 lg:order-1 max-w-lg reveal-left">
+            <div class="flex flex-col gap-3">
+              <p class="text-xs font-label text-primary uppercase tracking-[0.2em] font-semibold">The Experience</p>
+              <h2 class="text-3xl md:text-5xl font-headline text-on-surface leading-tight font-bold">Unboxing Intention</h2>
+            </div>
+            <p class="text-on-surface-variant leading-relaxed">
+              Every Nikhaus creation arrives housed in our signature textured vellum packaging, adorned with handprinted details and custom wax seals. We believe the candle burning ritual begins the very moment you receive your parcel, setting a calm mood of quiet reflection and sensory delight.
+            </p>
+            <div class="grid grid-cols-2 gap-6 mt-4">
+              <div class="flex flex-col gap-2">
+                <span class="material-symbols-outlined text-primary text-3xl font-light">eco</span>
+                <h4 class="text-sm font-headline font-bold text-on-surface">Sustainable Sourcing</h4>
+                <p class="text-xs text-on-surface-variant leading-relaxed">FSC-certified cardstock, soy inks, and recycled glass vessels.</p>
+              </div>
+              <div class="flex flex-col gap-2">
+                <span class="material-symbols-outlined text-primary text-3xl font-light">redeem</span>
+                <h4 class="text-sm font-headline font-bold text-on-surface">Atelier Gift Wraps</h4>
+                <p class="text-xs text-on-surface-variant leading-relaxed">Opt for signature ribbons and handwritten cards at checkout.</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="relative w-full aspect-[4/5] order-1 lg:order-2 reveal-right">
+            <div class="absolute inset-0 bg-surface-variant rounded-full blur-3xl opacity-30 transform translate-x-12 translate-y-12"></div>
+            <img alt="Premium textured candle packaging with gold branding" class="relative z-10 w-full h-full object-cover rounded-sm shadow-xl shadow-on-surface/5" src="/images/generated/Packaging.png">
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="w-full bg-surface-container-low border-t border-outline-variant/20 py-20 px-margin-mobile lg:px-margin-desktop">
+    <div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+      <div class="flex flex-col gap-6">
+        <span class="font-headline text-on-surface uppercase tracking-widest text-lg font-bold">Nikhaus</span>
+        <p class="text-sm text-on-surface-variant leading-relaxed max-w-xs">
+          Curated artisanal scents for the modern intentional home. Hand-poured in small batches, shipped PAN-India.
+        </p>
+      </div>
+      <div class="flex flex-col gap-4">
+        <h4 class="text-xs font-label text-on-surface uppercase tracking-widest mb-2 font-bold">Atelier Information</h4>
+        <a class="text-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Sustainability</a>
+        <a class="text-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Candle Care Guide</a>
+        <a class="text-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Shipping & Returns</a>
+      </div>
+      <div class="flex flex-col gap-4">
+        <h4 class="text-xs font-label text-on-surface uppercase tracking-widest mb-2 font-bold">Shop Collections</h4>
+        <a class="text-sm text-on-surface-variant hover:text-primary transition-colors" href="/shop.html">All Candles</a>
+        <a class="text-sm text-on-surface-variant hover:text-primary transition-colors" href="/shop.html?category=Sculptural">Sculptural Pillars</a>
+        <a class="text-sm text-on-surface-variant hover:text-primary transition-colors" href="/shop.html?category=Specialty">Specialty Candles</a>
+      </div>
+      <div class="flex flex-col gap-6">
+        <h4 class="text-xs font-label text-on-surface uppercase tracking-widest mb-2 font-bold">Connect</h4>
+        <p class="text-xs text-on-surface-variant tracking-wider">WHATSAPP: +91 97070 19220</p>
+        <div class="flex gap-4">
+          <a href="https://instagram.com/nikhauscandle.co" target="_blank" class="text-on-surface-variant hover:text-primary transition-colors">
+            <span class="material-symbols-outlined text-2xl font-light">share</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="max-w-container-max mx-auto mt-20 pt-8 border-t border-outline-variant/10 flex flex-col md:flex-row justify-between items-center gap-4">
+      <p class="text-xs text-on-surface-variant">© 2026 NIKHAUS CANDLE CO. ALL RIGHTS RESERVED.</p>
+      <div class="flex gap-6 text-xs text-on-surface-variant font-label uppercase">
+        <a href="#" class="hover:text-primary transition-colors">Privacy Policy</a>
+        <a href="#" class="hover:text-primary transition-colors">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script type="module" src="/js/app.js"></script>
+  <script type="module" src="/js/shop.js"></script>
+</body>
+</html>

@@ -1,0 +1,244 @@
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-error":"#ffffff","secondary-fixed":"#e4e2e1","error-container":"#ffdad6","surface-container":"#f2eee3","on-surface":"#1c1c15","surface-dim":"#dedacf","on-tertiary-container":"#464541","on-primary-fixed-variant":"#574500","on-primary-fixed":"#241a00","on-error-container":"#93000a","on-tertiary-fixed":"#1c1c18","outline":"#7f7663","primary-fixed":"#ffe088","on-primary-container":"#554300","inverse-primary":"#e9c349","surface-container-high":"#ece8dd","background":"#fdf9ee","surface":"#fdf9ee","inverse-on-surface":"#f5f0e5","error":"#ba1a1a","tertiary-container":"#b5b3ae","on-surface-variant":"#4d4635","on-secondary-fixed":"#1b1c1c","primary-container":"#d4af37","on-secondary-container":"#656464","secondary-container":"#e4e2e1","on-primary":"#ffffff","surface-variant":"#e6e2d7","on-tertiary-fixed-variant":"#474743","on-tertiary":"#ffffff","on-secondary-fixed-variant":"#474746","primary":"#735c00","surface-bright":"#fdf9ee","on-background":"#1c1c15","on-secondary":"#ffffff","secondary":"#5f5e5e","tertiary-fixed":"#e5e2dc","tertiary":"#5f5e5a","tertiary-fixed-dim":"#c9c6c1","primary-fixed-dim":"#e9c349","secondary-fixed-dim":"#c8c6c5","surface-tint":"#735c00","outline-variant":"#d0c5af","surface-container-lowest":"#ffffff","inverse-surface":"#323129","surface-container-highest":"#e6e2d7","surface-container-low":"#f7f3e8"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"container-max":"1440px","unit":"8px","margin-mobile":"20px","margin-desktop":"64px","gutter":"24px"},"fontFamily":{"headline-lg":["Playfair Display"],"body-lg":["Manrope"],"headline-lg-mobile":["Playfair Display"],"display-lg":["Playfair Display"],"label-sm":["Manrope"],"headline-md":["Playfair Display"],"body-md":["Manrope"]},"fontSize":{"headline-lg":["48px",{"lineHeight":"56px","fontWeight":"600"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"headline-lg-mobile":["32px",{"lineHeight":"40px","fontWeight":"600"}],"display-lg":["72px",{"lineHeight":"84px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-sm":["12px",{"lineHeight":"16px","letterSpacing":"0.1em","fontWeight":"600"}],"headline-md":["32px",{"lineHeight":"40px","fontWeight":"500"}],"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}]}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@100..900&family=Playfair+Display:wght@100..900&display=swap" rel="stylesheet"/></head><body class="bg-background font-body-md text-on-surface antialiased"><main class="w-full min-h-screen"><div class="flex flex-col w-full relative overflow-hidden bg-background min-h-[1024px]">
+<!-- Ambient Decor -->
+<div class="absolute top-0 right-0 w-2/3 h-full bg-gradient-to-l from-surface-container-low to-transparent mix-blend-multiply opacity-50 pointer-events-none"></div>
+<div class="absolute -top-[20%] -left-[10%] w-[50%] h-[50%] bg-primary-fixed/20 blur-[120px] rounded-full pointer-events-none"></div>
+<div class="max-w-container-max mx-auto w-full px-margin-mobile lg:px-margin-desktop py-12 lg:py-24 relative z-10 flex-grow flex flex-col">
+<!-- Breadcrumb & Header -->
+<div class="flex flex-col items-start gap-4 mb-16 w-full lg:w-10/12 mx-auto">
+<nav aria-label="Breadcrumb" class="flex items-center gap-2 text-label-sm font-label-sm text-on-surface-variant/60 tracking-[0.15em] uppercase">
+<a class="hover:text-primary transition-colors duration-300" href="#">Bag</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<a class="hover:text-primary transition-colors duration-300" href="#">Information</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<a class="hover:text-primary transition-colors duration-300" href="#">Shipping</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-on-surface font-semibold">Payment</span>
+</nav>
+<h1 class="text-display-lg font-display-lg text-on-surface tracking-tight mt-6 relative inline-block">
+                Final Details
+                <div class="absolute -bottom-2 left-0 w-1/3 h-1 bg-gradient-to-r from-primary to-transparent rounded-full"></div>
+</h1>
+</div>
+<!-- Main Layout: Split Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter lg:gap-16 w-full lg:w-10/12 mx-auto items-start">
+<!-- Left Column: Payment & Shipping Summary -->
+<div class="lg:col-span-7 flex flex-col gap-12">
+<!-- Quick Pay Options -->
+<section class="flex flex-col gap-6 animate-[fade-in-up_0.6s_ease-out]">
+<header class="flex items-center gap-4">
+<span class="flex items-center justify-center w-8 h-8 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm">01</span>
+<h2 class="text-headline-md font-headline-md text-on-surface">Express Checkout</h2>
+</header>
+<div class="grid grid-cols-2 gap-4">
+<button class="group relative overflow-hidden bg-[#5A31F4] text-white rounded-lg py-4 px-6 flex items-center justify-center gap-2 transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg shadow-black/10" type="button">
+<span class="font-bold text-[18px] tracking-wide relative z-10">Shop<span class="font-normal opacity-80">Pay</span></span>
+<div class="absolute inset-0 bg-white/10 translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-out"></div>
+</button>
+<button class="group relative overflow-hidden bg-[#FFC439] text-[#003087] rounded-lg py-4 px-6 flex items-center justify-center gap-2 transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg shadow-black/10" type="button">
+<span class="font-bold text-[18px] italic relative z-10">PayPal</span>
+<div class="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-out"></div>
+</button>
+</div>
+<div class="flex items-center gap-4 mt-2">
+<hr class="flex-grow border-t border-outline-variant/30"/>
+<span class="text-label-sm font-label-sm text-on-surface-variant uppercase tracking-widest">Or pay with card</span>
+<hr class="flex-grow border-t border-outline-variant/30"/>
+</div>
+</section>
+<!-- Secure Credit Card Entry -->
+<section class="flex flex-col gap-8 animate-[fade-in-up_0.8s_ease-out]">
+<header class="flex items-center justify-between">
+<div class="flex items-center gap-4">
+<span class="flex items-center justify-center w-8 h-8 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm">02</span>
+<h2 class="text-headline-md font-headline-md text-on-surface">Payment Method</h2>
+</div>
+<span class="material-symbols-outlined text-outline">lock</span>
+</header>
+<div class="bg-surface-container-low rounded-2xl p-6 lg:p-8 shadow-[0_10px_30px_rgba(43,43,43,0.03)] relative overflow-hidden group/card transition-all duration-500 hover:shadow-[0_15px_40px_rgba(43,43,43,0.06)]">
+<!-- Decorative Ghost Border -->
+<div class="absolute inset-0 border border-outline-variant/20 rounded-2xl pointer-events-none opacity-0 group-hover/card:opacity-100 transition-opacity duration-500"></div>
+<form class="flex flex-col gap-8 relative z-10" id="payment-form">
+<!-- Cardholder Name -->
+<div class="relative group">
+<input class="peer w-full bg-transparent border-b border-outline-variant py-3 text-body-lg font-body-lg text-on-surface focus:outline-none focus:border-primary focus:border-b-2 transition-all duration-300 placeholder-transparent" id="cc-name" placeholder="Name on card" required="" type="text"/>
+<label class="absolute left-0 top-3 text-body-lg font-body-lg text-on-surface-variant transition-all duration-300 peer-focus:-top-4 peer-focus:text-label-sm peer-focus:font-label-sm peer-focus:text-primary peer-valid:-top-4 peer-valid:text-label-sm peer-valid:font-label-sm peer-valid:text-on-surface pointer-events-none" for="cc-name">Name on card</label>
+</div>
+<!-- Card Number -->
+<div class="relative group">
+<input class="peer w-full bg-transparent border-b border-outline-variant py-3 pr-12 text-body-lg font-body-lg text-on-surface tracking-widest focus:outline-none focus:border-primary focus:border-b-2 transition-all duration-300 placeholder-transparent" id="cc-number" inputmode="numeric" pattern="[0-9\s]{13,19}" placeholder="Card number" required="" type="text"/>
+<label class="absolute left-0 top-3 text-body-lg font-body-lg text-on-surface-variant transition-all duration-300 peer-focus:-top-4 peer-focus:text-label-sm peer-focus:font-label-sm peer-focus:text-primary peer-valid:-top-4 peer-valid:text-label-sm peer-valid:font-label-sm peer-valid:text-on-surface pointer-events-none" for="cc-number">Card number</label>
+<div class="absolute right-0 top-1/2 -translate-y-1/2 flex gap-1 opacity-50 peer-focus:opacity-100 transition-opacity">
+<span class="w-8 h-5 bg-surface-container rounded-sm block"></span>
+<span class="w-8 h-5 bg-surface-container rounded-sm block"></span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<!-- Expiry -->
+<div class="relative group">
+<input class="peer w-full bg-transparent border-b border-outline-variant py-3 text-body-lg font-body-lg text-on-surface tracking-widest focus:outline-none focus:border-primary focus:border-b-2 transition-all duration-300 placeholder-transparent" id="cc-exp" placeholder="MM/YY" required="" type="text"/>
+<label class="absolute left-0 top-3 text-body-lg font-body-lg text-on-surface-variant transition-all duration-300 peer-focus:-top-4 peer-focus:text-label-sm peer-focus:font-label-sm peer-focus:text-primary peer-valid:-top-4 peer-valid:text-label-sm peer-valid:font-label-sm peer-valid:text-on-surface pointer-events-none" for="cc-exp">Expiration (MM/YY)</label>
+</div>
+<!-- CVV -->
+<div class="relative group">
+<input class="peer w-full bg-transparent border-b border-outline-variant py-3 text-body-lg font-body-lg text-on-surface tracking-widest focus:outline-none focus:border-primary focus:border-b-2 transition-all duration-300 placeholder-transparent" id="cc-cvv" inputmode="numeric" maxlength="4" placeholder="CVV" required="" type="text"/>
+<label class="absolute left-0 top-3 text-body-lg font-body-lg text-on-surface-variant transition-all duration-300 peer-focus:-top-4 peer-focus:text-label-sm peer-focus:font-label-sm peer-focus:text-primary peer-valid:-top-4 peer-valid:text-label-sm peer-valid:font-label-sm peer-valid:text-on-surface pointer-events-none" for="cc-cvv">Security Code</label>
+<button aria-label="What is this?" class="absolute right-0 top-1/2 -translate-y-1/2 text-outline hover:text-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">help</span>
+</button>
+</div>
+</div>
+</form>
+</div>
+</section>
+<!-- Billing Address Toggle -->
+<section class="animate-[fade-in-up_1.0s_ease-out]">
+<label class="flex items-center gap-4 cursor-pointer group">
+<div class="relative flex items-center justify-center">
+<input checked="" class="peer appearance-none w-6 h-6 border-2 border-outline rounded bg-transparent checked:bg-primary checked:border-primary transition-colors duration-300" type="checkbox"/>
+<span class="material-symbols-outlined absolute text-on-primary text-[16px] opacity-0 peer-checked:opacity-100 transition-opacity duration-300 pointer-events-none">check</span>
+</div>
+<span class="text-body-md font-body-md text-on-surface group-hover:text-primary transition-colors duration-300">Billing address same as shipping</span>
+</label>
+</section>
+</div>
+<!-- Right Column: Order Summary & Actions (Sticky) -->
+<div class="lg:col-span-5 relative mt-12 lg:mt-0 animate-[fade-in-up_0.7s_ease-out]">
+<div class="sticky top-12 bg-surface-container-high rounded-3xl p-8 lg:p-10 shadow-[0_20px_60px_rgba(43,43,43,0.08)] flex flex-col gap-8 backdrop-blur-xl bg-opacity-95">
+<!-- Decorative Element -->
+<div class="absolute -top-6 -right-6 w-32 h-32 bg-primary-container/20 rounded-full blur-[40px] pointer-events-none"></div>
+<header>
+<h2 class="text-headline-lg font-headline-lg text-on-surface mb-2">Order Summary</h2>
+<p class="text-body-md font-body-md text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-outline text-[18px]">local_shipping</span>
+                            Shipping to: <strong>Eleanor Shellstrop</strong>, 123 Artisan Way...
+                        </p>
+</header>
+<!-- Items List -->
+<div class="flex flex-col gap-6">
+<!-- Item 1 -->
+<div class="flex gap-4 group cursor-pointer relative">
+<div class="w-20 h-24 rounded-lg overflow-hidden relative shadow-sm shrink-0">
+<img class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-110" data-alt="A macro shot of a luxurious, dark charcoal frosted glass candle jar with a gold minimalist label reading 'MIDNIGHT OUD'. The candle is unlit, revealing creamy soy wax. The background is a soft, out-of-focus champagne gold silk draping, emphasizing the high-contrast, modern editorial luxury aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZDd-36MJFbB0UjCZJJerBE5ybmvOO61eaazgLhEdMuzPeR1AstO42RbcM6KVfzboKmsooydjEKRK5Qove1VHT010hGRpqnWqpqsY-0jKE0a-LP4MwcjQl7GGUK8cx3-5J6LX9u8ZsB9r6nkcauPZuo6mxg15ejoCGVJr5sqiK9moNPxzWtIzubU3zFslEpIPWpYq3csLDBLZESmDNtb-0bWzpKUY_qP3VVZmi-owlK8dRuvL1rl6XLl2u7YO4zwnjMzgr9X930bs"/>
+<div class="absolute inset-0 bg-black/5 group-hover:bg-transparent transition-colors duration-500"></div>
+</div>
+<div class="flex flex-col justify-center flex-grow">
+<h3 class="text-body-lg font-body-lg text-on-surface font-semibold truncate group-hover:text-primary transition-colors duration-300">Midnight Oud</h3>
+<div class="flex items-center gap-2 mt-1 mb-2">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full border border-outline-variant/50 bg-surface text-on-surface-variant text-[10px] font-label-sm uppercase tracking-widest">Smoked Agarwood</span>
+</div>
+<div class="flex justify-between items-center w-full mt-auto">
+<span class="text-body-md font-body-md text-on-surface-variant">Qty: 1</span>
+<span class="text-body-lg font-body-lg text-on-surface font-medium">$85.00</span>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex gap-4 group cursor-pointer relative">
+<div class="w-20 h-24 rounded-lg overflow-hidden relative shadow-sm shrink-0">
+<img class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-110" data-alt="A minimalist white ceramic candle vessel sitting on a textured slate surface. The label features fine, elegant serif typography reading 'SANTAL BLUSH'. Soft, ambient lighting creates a dramatic shadow to the left, highlighting the smooth texture of the vessel against the rough stone, in a sophisticated editorial style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuALegn4gyrUYDw28kufjErjJyN8-XJPxi4TYUqci5i_RYtiRPbMEqoafC0g1KAQk6pjkGSw9eRmI_qg_KSdPz6AJWH0a9MGsVXvjwDPe5Pag4ARrGWV27MLw6CK3liIojlQ_vSqIRNdike01vSCK47hrPlNw3Tkog6ONvQdSW9DCCYWemJUilbUQkHn_NjZyrmq-IEnBIaHOVhFA1B3DDgsTcsALIxKpcV6RT9Hyc_E54H8hrCK_Gql1JYXmOgI7pEfkpiZcQ8J4Pc"/>
+<div class="absolute inset-0 bg-black/5 group-hover:bg-transparent transition-colors duration-500"></div>
+</div>
+<div class="flex flex-col justify-center flex-grow">
+<h3 class="text-body-lg font-body-lg text-on-surface font-semibold truncate group-hover:text-primary transition-colors duration-300">Santal Blush</h3>
+<div class="flex items-center gap-2 mt-1 mb-2">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full border border-outline-variant/50 bg-surface text-on-surface-variant text-[10px] font-label-sm uppercase tracking-widest">Sandalwood & Iris</span>
+</div>
+<div class="flex justify-between items-center w-full mt-auto">
+<span class="text-body-md font-body-md text-on-surface-variant">Qty: 2</span>
+<span class="text-body-lg font-body-lg text-on-surface font-medium">$150.00</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Bespoke Options Summary -->
+<div class="p-4 bg-surface rounded-xl border border-outline-variant/20 flex flex-col gap-3 relative overflow-hidden group/bespoke">
+<div class="absolute left-0 top-0 w-1 h-full bg-primary/40 group-hover/bespoke:bg-primary transition-colors duration-300"></div>
+<h4 class="text-label-sm font-label-sm text-on-surface uppercase tracking-widest flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary">redeem</span>
+                            Bespoke Touches
+                        </h4>
+<div class="flex flex-col gap-1 text-body-md font-body-md text-on-surface-variant pl-6">
+<p class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-outline-variant inline-block"></span> Signature Black Box Packaging</p>
+<p class="flex items-start gap-2 italic">
+<span class="material-symbols-outlined text-[14px] mt-1 opacity-60">format_quote</span>
+                                "Happy Anniversary, my love. Here's to burning bright."
+                            </p>
+</div>
+</div>
+<!-- Totals -->
+<div class="flex flex-col gap-3 pt-6 border-t border-outline-variant/30">
+<div class="flex justify-between text-body-md font-body-md text-on-surface-variant">
+<span>Subtotal</span>
+<span>$235.00</span>
+</div>
+<div class="flex justify-between text-body-md font-body-md text-on-surface-variant">
+<span>Shipping (Expedited)</span>
+<span>$15.00</span>
+</div>
+<div class="flex justify-between text-body-md font-body-md text-on-surface-variant">
+<span>Taxes</span>
+<span>$21.25</span>
+</div>
+<div class="flex justify-between text-headline-md font-headline-md text-on-surface mt-4 pt-4 border-t border-outline-variant/30 items-end">
+<span class="text-body-lg font-body-lg">Total</span>
+<span class="text-primary-fixed-dim">$271.25</span>
+</div>
+</div>
+<!-- Submit Action -->
+<div class="mt-4 flex flex-col gap-4">
+<button class="w-full bg-on-surface text-on-primary py-5 rounded-lg text-body-lg font-body-lg font-semibold tracking-wide hover:bg-inverse-primary hover:text-on-primary-container transition-all duration-300 shadow-[0_10px_20px_rgba(28,28,21,0.2)] hover:shadow-[0_15px_30px_rgba(233,195,73,0.3)] relative overflow-hidden group/btn flex items-center justify-center gap-3" form="payment-form" type="submit">
+<span class="relative z-10 flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px]">lock</span>
+                                Complete Order
+                            </span>
+<div class="absolute inset-0 bg-white/10 translate-y-full group-hover/btn:translate-y-0 transition-transform duration-300 ease-in-out"></div>
+</button>
+<p class="text-center text-label-sm font-label-sm text-on-surface-variant/70 flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-[14px]">encrypted</span>
+                            Payments are secure and encrypted.
+                        </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<style>
+    @keyframes fade-in-up {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+</style>
+<script>
+    // Simple micro-interaction for input formatting
+    document.addEventListener('DOMContentLoaded', () => {
+        const ccNumberInput = document.getElementById('cc-number');
+        const ccExpInput = document.getElementById('cc-exp');
+
+        // Basic CC Number formatting (spaces every 4 digits)
+        ccNumberInput.addEventListener('input', (e) => {
+            let value = e.target.value.replace(/\D/g, '');
+            if (value.length > 0) {
+                value = value.match(/.{1,4}/g).join(' ');
+            }
+            e.target.value = value;
+        });
+
+        // Basic Expiry formatting (MM/YY)
+        ccExpInput.addEventListener('input', (e) => {
+             let value = e.target.value.replace(/\D/g, '');
+             if (value.length > 2) {
+                 value = value.substring(0, 2) + '/' + value.substring(2, 4);
+             }
+             e.target.value = value;
+        });
+    });
+</script></main></body></html>
